@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
         try { // used to run a risky code
-    java.nio.file.Path path = java.nio.file.Paths.get("data.csv");// means try to open file named data.csv
+    java.nio.file.Path path = java.nio.file.Paths.get("sample_data.csv");// means try to open file named data.csv
     java.util.List<String> lines = java.nio.file.Files.readAllLines(path);// reads each line as a string and stores inside List<String> 
 
     for (String line : lines) {
